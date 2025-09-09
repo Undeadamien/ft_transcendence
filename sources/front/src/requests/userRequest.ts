@@ -72,13 +72,11 @@ export const handleEditUser = async (
       setUser(response.data);
       setEdit(false);
     } else {
-      console.log("Mise à jour échouée sans message d'erreur.");
       setError(useLanguage("error_update_account"));
 
       setShowModalError(true);
     }
   } catch (error) {
-    console.error("Une erreur est survenue lors de la requête:", error);
     setError(useLanguage("error_update_account"));
 
     setShowModalError(true);

@@ -31,6 +31,10 @@ function handleAttr(component: Component, element: HTMLElement) {
 
   for (const [key, value] of Object.entries(component.attr)) {
     switch (key) {
+      case "onSubmit":
+        element.onsubmit = (event) =>
+          (value as (event: Event) => void)(event);
+        break;
       case "onClick":
         element.onclick = (event) =>
           (value as (event: MouseEvent) => void)(event);

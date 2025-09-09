@@ -36,8 +36,8 @@ function handleUpdateFriend(
 }
 
 function handleErrorFriend(
-  data: Friendship | { message: string },
+  _data: Friendship | { message: string },
   _states: FriendsStates
 ) {
-  console.log(data);
+  
 }

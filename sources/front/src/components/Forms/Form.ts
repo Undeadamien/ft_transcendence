@@ -13,7 +13,7 @@ const Form = (
 ) => {
   let { attr } = props;
   const default_attr = { class: form_default, enctype: "multipart/formdata" };
-  attr = { ...default_attr, ...attr };
+  attr = { ...default_attr, ...attr, onSubmit: (e) => { e.preventDefault(); } };
 
   return createElement("form", attr, ...inputs);
 };

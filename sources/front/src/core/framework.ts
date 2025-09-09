@@ -10,9 +10,11 @@ export type ComponentAttr = {
   src?: string;
   onClick?: (event: MouseEvent) => void;
   onInput?: (event: InputEvent) => void;
+  onSubmit?: (event: Event) => void;
   onChange?: (event: Event) => void;
   name?: string;
   type?: string;
+  autoFocus?: boolean;
   placeholder?: string;
   ref?: { current: HTMLElement | null };
   checked?: boolean;

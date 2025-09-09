@@ -29,7 +29,6 @@ export async function fetchAPI(path: string, options: RequestInit) {
       // console.log(data);
       return data;
     })
-    .catch((error) => console.log(error));
 }
 
 export function getStorage(storage: Storage, key: string) {

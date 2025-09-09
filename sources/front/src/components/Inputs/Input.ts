@@ -33,6 +33,8 @@ const Input = (
   labelAttr = { ...defaultLabelAttr, ...labelAttr };
 
   const handleInput = (event: InputEvent) => {
+    event.preventDefault();
+    
     const target = event.target as HTMLInputElement;
     if (!target) return;
 

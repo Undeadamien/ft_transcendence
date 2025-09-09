@@ -42,6 +42,7 @@ const start = async () => {
 		console.log(err);
 		process.exit(1);
 	}
+	console.log("Server front ip : ", process.env.FRONT_URL);
 };
 
 start();

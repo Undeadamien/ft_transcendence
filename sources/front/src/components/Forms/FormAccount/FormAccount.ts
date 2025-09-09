@@ -161,8 +161,8 @@ const FormAccount = (
           class: submit_account_default(isEditing),
           onClick: () => {
             if (isEditing) {
-              setIsView(false);
               handleEditUser(setEditing, setShowMoral, setError);
+              setIsView(false);
             }
           },
           ...(!isEditing ? { disabled: true } : {}),

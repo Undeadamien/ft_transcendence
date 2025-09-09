@@ -87,7 +87,7 @@
     "error_update_account": "Erreur Modification du Compte, veuillez essayer plus tard",
     "error_name_length": "Erreur de Nom d'utilisateur :\n 3 caractères minimum et 20 caractères maximum",
     "error_pw_length": "Erreur du mot de passe :\n 8 caractères minimum",
-    "error_pw_complexity": "Erreur du mot de passe :\n 1 spz-écial, 1 nombre, 1 majuscule (minimum)",
+    "error_pw_complexity": "Erreur du mot de passe :\n 1 spécial, 1 nombre, 1 majuscule (minimum)",
     "error_email_format": "Erreur d'email :\n ce n'est pas le format d'un email",
     "empty_form": "Erreur champ vide : ",
     "error_account": "Une erreur est survenue, veuillez essayer plus tard",
